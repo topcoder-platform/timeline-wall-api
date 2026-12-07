@@ -18,5 +18,10 @@
   },
   "imageUsers": {
     "timeline-wall-api": "app"
+  },
+  "devJwtParameters": {
+    "timeline-wall-api": [
+      "/config/common/global-appvar/JWT_ISSUER_POLICIES"
+    ]
   }
 }
