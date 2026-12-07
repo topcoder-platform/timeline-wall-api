@@ -24,7 +24,7 @@
     "lodash": "4.18.1",
     "pg": "8.23.1",
     "sharp": "0.35.5",
-    "tc-core-library-js": "https://codeload.github.com/topcoder-platform/tc-core-library-js/tar.gz/c2df92b2227089909ab6e229df0ec6b658bb431a"
+    "tc-core-library-js": "https://codeload.github.com/topcoder-platform/tc-core-library-js/tar.gz/c7c8fab502b7152dd06b1ce46cdb703e0e13b357"
   },
   "devDependencies": {
     "nodemon": "3.1.14"
